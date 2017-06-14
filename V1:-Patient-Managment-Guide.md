@@ -45,8 +45,6 @@ It is an open source web based patient management application. You are free to u
 + You can create virtual host for public folder to create the custom domain URL
 > https://www.digitalocean.com/community/tutorials/how-to-set-up-apache-virtual-hosts-on-ubuntu-14-04-lts
 
-------
-
 ## Home
 After successful installation you can see the following screen on the browser window. On mobile browser visit the URL the observe the following home page.
 
@@ -56,9 +54,6 @@ After successful installation you can see the following screen on the browser wi
 ### Mobile Home Page Design
 
 ![home](https://user-images.githubusercontent.com/19265427/26876705-0c65b2de-4ba5-11e7-960a-793fafd76b8c.png)
-
--------
-
 
 ## Module 1: New Registration
 
@@ -87,8 +82,6 @@ User can register the details on this link
 
 ![view-register](https://user-images.githubusercontent.com/19265427/26876726-1a8f22fa-4ba5-11e7-9b16-1d3b66b88799.png)
 
-----------
-
 ## Module 2: Lab/Vitals
 
 User can update the lab test details on this module.
@@ -106,8 +99,6 @@ User can update the lab test details on this module.
 ### Add Lab Details
 
 ![add-lab-vitals](https://user-images.githubusercontent.com/19265427/27117034-36a05912-50f2-11e7-9ee6-cd1285e08c14.png)
-
-----------
 
 ## Module 3: Visit Records
 
@@ -127,8 +118,6 @@ User can download the existing uploads by clicking on the download link
 ### Add Visit Records
 
 ![add-visit](https://user-images.githubusercontent.com/19265427/27117103-a2b598e2-50f2-11e7-93e9-689d797cf67f.png)
-
---------------
 
 ## Module 4: Doctor Notes
 
