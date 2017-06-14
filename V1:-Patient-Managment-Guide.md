@@ -45,6 +45,8 @@ It is an open source web based patient management application. You are free to u
 + You can create virtual host for public folder to create the custom domain URL
 > https://www.digitalocean.com/community/tutorials/how-to-set-up-apache-virtual-hosts-on-ubuntu-14-04-lts
 
+------
+
 ## Home
 After successful installation you can see the following screen on the browser window. On mobile browser visit the URL the observe the following home page.
 
@@ -55,6 +57,93 @@ After successful installation you can see the following screen on the browser wi
 
 ![home](https://user-images.githubusercontent.com/19265427/26876705-0c65b2de-4ba5-11e7-960a-793fafd76b8c.png)
 
+-------
 
 
+## Module 1: New Registration
 
+User can register the details on this link
+
+### Add New Registration
+
+![add-register](https://user-images.githubusercontent.com/19265427/26876723-1a8ae8d4-4ba5-11e7-9cbd-a2fc6f97f8d2.png)
+
+### List All Registration
+
+![list-register](https://user-images.githubusercontent.com/19265427/26876727-1a924a20-4ba5-11e7-9b5a-a7e95388787c.png)
+
+1. User can delete the patient registeration details
+2. Patient complete details can be viewed by clicking on the view button
+3. User can modify the existing details as they wish
+4. Pagination provided to list more data
+
+### Edit Registration
+
+![edit-1-register](https://user-images.githubusercontent.com/19265427/26876724-1a8badaa-4ba5-11e7-84b7-b8be29eef778.png)
+
+![edit-2-register](https://user-images.githubusercontent.com/19265427/26876725-1a8d5790-4ba5-11e7-99ad-63b5885ab2a9.png)
+
+### View Registration
+
+![view-register](https://user-images.githubusercontent.com/19265427/26876726-1a8f22fa-4ba5-11e7-9b16-1d3b66b88799.png)
+
+----------
+
+## Module 2: Lab/Vitals
+
+User can update the lab test details on this module.
+
+- User has to select the patient details first
+
+### Patient Search
+
+![patient-search](https://user-images.githubusercontent.com/19265427/26876706-0c9bf556-4ba5-11e7-8fa2-07efe066806c.png)
+
+### View Lab Details
+
+![list-lab-vitals](https://user-images.githubusercontent.com/19265427/27117035-36ad14ea-50f2-11e7-9cba-c2472834ee32.png)
+
+### Add Lab Details
+
+![add-lab-vitals](https://user-images.githubusercontent.com/19265427/27117034-36a05912-50f2-11e7-9ee6-cd1285e08c14.png)
+
+----------
+
+## Module 3: Visit Records
+
+User can update their visit details on this module along with they can upload the lab test reports by image format. Also doctor notes can be included.
+
+- User has to select the patient details first
+
+### Patient Search
+
+![patient-search](https://user-images.githubusercontent.com/19265427/26876706-0c9bf556-4ba5-11e7-8fa2-07efe066806c.png)
+
+### View All Visit Records
+User can download the existing uploads by clicking on the download link
+
+![list-visit](https://user-images.githubusercontent.com/19265427/27117104-a308d886-50f2-11e7-9b94-c18e64b744e9.png)
+
+### Add Visit Records
+
+![add-visit](https://user-images.githubusercontent.com/19265427/27117103-a2b598e2-50f2-11e7-93e9-689d797cf67f.png)
+
+--------------
+
+## Module 4: Doctor Notes
+
+Doctors can update the remarks and notes about the patient for a particular date
+
+- User has to select the patient details first
+
+### Patient Search
+
+![patient-search](https://user-images.githubusercontent.com/19265427/26876706-0c9bf556-4ba5-11e7-8fa2-07efe066806c.png)
+
+### View Notes
+
+![list-dr-notes](https://user-images.githubusercontent.com/19265427/27117163-f2bd47ae-50f2-11e7-962d-d7b4a9259502.png)
+
+### Add Notes
+
+![add-dr-notes](https://user-images.githubusercontent.com/19265427/27117162-f2687a8a-50f2-11e7-8f8f-826a10a42f18.png)
